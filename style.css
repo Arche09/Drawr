@@ -160,10 +160,10 @@ figcaption {
 #drawer2 {
     top: 5px;
     left: -24px;
-    width: 150px;
+    width: 300px;
     height: 150px;
     padding-left: 20px;
-    padding-right: 20px;
+    padding-right: 120px;
 }
 
 #drawer2:hover {
@@ -180,4 +180,29 @@ figcaption {
 
 #drawer1:hover {
     transform: translateY(-135px);
+}
+
+#drawer3 {
+    top: 5px;
+    right: -25px;
+    width: 250px;
+    height: 150px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+#drawer3:hover {
+    transform: translateX(200px);
+}
+
+#drawer4 {
+    bottom: -25px;
+    left: 80px;
+    width: 300px;
+    height: 150px;
+    padding-top: 20px;
+}
+
+#drawer4:hover {
+    transform: translateY(100px);
 }
